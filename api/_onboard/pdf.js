@@ -103,7 +103,7 @@ export async function agreementPDF(doc, sig, intakeSummary, audit) {
   pdf.setTitle(`${doc.title} — ${safe(doc.clientName)}`);
   pdf.setAuthor('Sync Race Studios');
   pdf.setSubject(`Signed ${new Date(sig.signedAt).toISOString()}`);
-  pdf.setCreator('srcs.online/start');
+  pdf.setCreator('srcsdesign.com/start');
   const fonts = { reg: await pdf.embedFont(StandardFonts.Helvetica), bold: await pdf.embedFont(StandardFonts.HelveticaBold), sig: await pdf.embedFont(StandardFonts.TimesRomanItalic) };
   const w = new Writer(pdf, fonts, `Sync Race Studios · ${doc.title} · ${safe(doc.clientName)} · Document ${audit.sha256.slice(0, 12)}`);
 

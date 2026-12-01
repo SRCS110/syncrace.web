@@ -5,7 +5,7 @@ import { createClient } from '@supabase/supabase-js';
 import { Resend } from 'resend';
 import { checkRequest, lockHeaders } from './guard.js';
 
-export const SITE = (process.env.SITE_ORIGIN || 'https://www.srcs.online').replace(/\/$/, '');
+export const SITE = (process.env.SITE_ORIGIN || 'https://www.srcsdesign.com').replace(/\/$/, '');
 export const BUCKET = 'client-files';
 const SUPABASE_URL = process.env.SUPABASE_URL || 'https://jhlnvcpfldlnraaoyhkz.supabase.co';
 const NOTIFY = process.env.ONBOARD_NOTIFY || process.env.CONTACT_TO || process.env.CONTACT_TO_EMAIL || 'hello@srcs.online';

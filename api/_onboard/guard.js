@@ -1,4 +1,4 @@
-// Request and input guards shared by every srcs.online API endpoint.
+// Request and input guards shared by every srcsdesign.com API endpoint.
 // Output is always escaped where it's rendered; these checks are the second
 // layer: markup and script never get stored in the first place.
 
@@ -58,7 +58,7 @@ export function cleanUrl(input, label = 'Website') {
 
 // Allowed browser origins. Requests from any other site are refused.
 const ORIGINS = new Set(
-  (process.env.ALLOWED_ORIGINS || 'https://www.srcs.online,https://srcs.online').split(',').map((s) => s.trim()).filter(Boolean),
+  (process.env.ALLOWED_ORIGINS || 'https://www.srcsdesign.com,https://srcsdesign.com,https://www.srcs.online,https://srcs.online').split(',').map((s) => s.trim()).filter(Boolean),
 );
 
 /**

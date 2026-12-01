@@ -1,5 +1,5 @@
 /* ============================================================
-   /api/onboard — client onboarding for srcs.online/start
+   /api/onboard — client onboarding for srcsdesign.com/start
 
    GET  ?action=spec                 intake form definition
    GET  ?action=invite&t=TOKEN       the client's invite (project, fees, status)

@@ -1,5 +1,5 @@
 /* ============================================================
-   /api/onboard-admin — client files for srcs.online/start/admin
+   /api/onboard-admin — client files for srcsdesign.com/start/admin
    Sign-in is the SRCS CMS login (Supabase). Only users in public.admins.
 
    GET  ?action=list                     every client, newest first
@@ -31,7 +31,7 @@ async function requireAdmin(req) {
   const fail = async (status, msg) => { await logEvent(req, 'admin_auth_failed', { detail: { status } }); throw new HttpError(status, msg); };
   const h = String(req.headers.authorization || '');
   const token = h.startsWith('Bearer ') ? h.slice(7).trim() : '';
-  // Only an SRCS editor pass for srcs.online is accepted (never a full Supabase session),
+  // Only an SRCS editor pass for srcsdesign.com is accepted (never a full Supabase session),
   // checked by the editor service, then against the admins table here.
   if (!token.startsWith('scms1.') || token.length > 2048) return fail(401, 'Please sign in.');
   let who;

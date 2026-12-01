@@ -1,5 +1,5 @@
 # Sync Race Studios
-# Must sit at the site root: https://www.srcs.online/robots.txt
+# Must sit at the site root: https://www.srcsdesign.com/robots.txt
 # A robots.txt inside a subfolder is never read.
 
 User-agent: *
@@ -36,4 +36,4 @@ Allow: /
 User-agent: meta-externalagent
 Allow: /
 
-Sitemap: https://www.srcs.online/sitemap.xml
+Sitemap: https://www.srcsdesign.com/sitemap.xml

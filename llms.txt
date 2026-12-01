@@ -10,47 +10,47 @@ The logo is a dragon curve: a strip of paper folded in half ten times and opened
 
 ## Pages
 
-- [Home](https://www.srcs.online/): What the studio does, recent work, and how a project runs.
-- [Services](https://www.srcs.online/services): All services and how they connect.
-- [Website design](https://www.srcs.online/websites): Custom websites, redesigns, domains and hosting.
-- [Google Business Profile & Ads](https://www.srcs.online/google-business): Profile setup, verification, posts and reviews, plus Google Ads campaigns, conversion tracking and monthly reporting.
-- [Logo design & branding](https://www.srcs.online/branding): Logos, colour palettes, typefaces and brand guides.
-- [Marketing campaigns](https://www.srcs.online/marketing): Campaign planning, creative, landing pages and tracking for launches, seasons and events. Billed hourly.
-- [AI website assistants](https://www.srcs.online/ai-agents): AI chatbots for business websites in Santa Rosa and Sonoma County, powered by Claude, that answer visitors' questions from the business's own information, capture leads and send people to book. $199/month plus AI usage billed at cost, on a website Sync Race Studios builds or any other website.
-- [Content engine](https://www.srcs.online/content): Optional $50/month add-on that publishes new blog posts to a client's website on a regular schedule.
-- [Print & creative](https://www.srcs.online/print): Business cards, flyers, menus, posters, signage and social graphics.
-- [Business apps](https://www.srcs.online/apps): Booking, intake forms, dashboards, directories and automations.
-- [Resources](https://www.srcs.online/resources): Guides for small businesses on websites, search, branding and advertising.
-  - [Squarespace and Wix: where website builders hold your traffic back](https://www.srcs.online/resources-website-builders)
-  - [Why your website needs Google Search Console and Bing Webmaster Tools](https://www.srcs.online/resources-search-console-bing)
-  - [Backlinks: why they matter and how a local business can earn them](https://www.srcs.online/resources-backlinks)
-  - [Why quality branding matters for a small business](https://www.srcs.online/resources-branding)
-  - [Before you spend on Google Ads, set up conversion tracking](https://www.srcs.online/resources-google-ads-tracking)
-- [Work](https://www.srcs.online/work): Live client projects.
-- [About](https://www.srcs.online/about): The dragon curve logo and what it means for how the studio works.
-- [Pricing](https://www.srcs.online/pricing): Website build fees, $49/month hosting with a built-in content editor, app quotes and hourly rates.
-- [Get started](https://www.srcs.online/contact): Contact form for enquiries.
-- [Wanderlust Santa Rosa case study](https://www.srcs.online/wanderlust): Food truck festival website, vendor application and market admin.
-- [Stay Santa Rosa case study](https://www.srcs.online/staysantarosa): Sonoma travel guide with a 79-place directory and direct hotel booking.
-- [Topophilia Design Studio case study](https://www.srcs.online/topophilia): Logo, branding and website for a Santa Rosa interior and wardrobe design studio, with Google Analytics, Search Console and Bing Webmaster Tools.
-- [Playground](https://www.srcs.online/arcade): Browser games.
-- [Privacy policy](https://www.srcs.online/privacy)
-- [Terms of use](https://www.srcs.online/terms)
-- [Accessibility statement](https://www.srcs.online/accessibility)
+- [Home](https://www.srcsdesign.com/): What the studio does, recent work, and how a project runs.
+- [Services](https://www.srcsdesign.com/services): All services and how they connect.
+- [Website design](https://www.srcsdesign.com/websites): Custom websites, redesigns, domains and hosting.
+- [Google Business Profile & Ads](https://www.srcsdesign.com/google-business): Profile setup, verification, posts and reviews, plus Google Ads campaigns, conversion tracking and monthly reporting.
+- [Logo design & branding](https://www.srcsdesign.com/branding): Logos, colour palettes, typefaces and brand guides.
+- [Marketing campaigns](https://www.srcsdesign.com/marketing): Campaign planning, creative, landing pages and tracking for launches, seasons and events. Billed hourly.
+- [AI website assistants](https://www.srcsdesign.com/ai-agents): AI chatbots for business websites in Santa Rosa and Sonoma County, powered by Claude, that answer visitors' questions from the business's own information, capture leads and send people to book. $199/month plus AI usage billed at cost, on a website Sync Race Studios builds or any other website.
+- [Content engine](https://www.srcsdesign.com/content): Optional $50/month add-on that publishes new blog posts to a client's website on a regular schedule.
+- [Print & creative](https://www.srcsdesign.com/print): Business cards, flyers, menus, posters, signage and social graphics.
+- [Business apps](https://www.srcsdesign.com/apps): Booking, intake forms, dashboards, directories and automations.
+- [Resources](https://www.srcsdesign.com/resources): Guides for small businesses on websites, search, branding and advertising.
+  - [Squarespace and Wix: where website builders hold your traffic back](https://www.srcsdesign.com/resources-website-builders)
+  - [Why your website needs Google Search Console and Bing Webmaster Tools](https://www.srcsdesign.com/resources-search-console-bing)
+  - [Backlinks: why they matter and how a local business can earn them](https://www.srcsdesign.com/resources-backlinks)
+  - [Why quality branding matters for a small business](https://www.srcsdesign.com/resources-branding)
+  - [Before you spend on Google Ads, set up conversion tracking](https://www.srcsdesign.com/resources-google-ads-tracking)
+- [Work](https://www.srcsdesign.com/work): Live client projects.
+- [About](https://www.srcsdesign.com/about): The dragon curve logo and what it means for how the studio works.
+- [Pricing](https://www.srcsdesign.com/pricing): Website build fees, $49/month hosting with a built-in content editor, app quotes and hourly rates.
+- [Get started](https://www.srcsdesign.com/contact): Contact form for enquiries.
+- [Wanderlust Santa Rosa case study](https://www.srcsdesign.com/wanderlust): Food truck festival website, vendor application and market admin.
+- [Stay Santa Rosa case study](https://www.srcsdesign.com/staysantarosa): Sonoma travel guide with a 79-place directory and direct hotel booking.
+- [Topophilia Design Studio case study](https://www.srcsdesign.com/topophilia): Logo, branding and website for a Santa Rosa interior and wardrobe design studio, with Google Analytics, Search Console and Bing Webmaster Tools.
+- [Playground](https://www.srcsdesign.com/arcade): Browser games.
+- [Privacy policy](https://www.srcsdesign.com/privacy)
+- [Terms of use](https://www.srcsdesign.com/terms)
+- [Accessibility statement](https://www.srcsdesign.com/accessibility)
 
 
 ## Sonoma County
 
 Sync Race Studios serves businesses across Sonoma County, California.
 
-- [Website design in Sonoma County](https://www.srcs.online/website-design-sonoma-county)
-- [Google Business Profile and Ads in Sonoma County](https://www.srcs.online/google-business-profile-sonoma-county)
-- [Logo design and branding in Sonoma County](https://www.srcs.online/logo-design-sonoma-county)
-- [Marketing campaigns in Sonoma County](https://www.srcs.online/marketing-campaigns-sonoma-county)
-- [Print design in Sonoma County](https://www.srcs.online/print-design-sonoma-county)
-- [Small business apps in Sonoma County](https://www.srcs.online/business-apps-sonoma-county)
-- [AI chatbots for Santa Rosa business websites](https://www.srcs.online/ai-chatbot-santa-rosa)
-- [Blog content for Sonoma County businesses](https://www.srcs.online/blog-content-sonoma-county)
+- [Website design in Sonoma County](https://www.srcsdesign.com/website-design-sonoma-county)
+- [Google Business Profile and Ads in Sonoma County](https://www.srcsdesign.com/google-business-profile-sonoma-county)
+- [Logo design and branding in Sonoma County](https://www.srcsdesign.com/logo-design-sonoma-county)
+- [Marketing campaigns in Sonoma County](https://www.srcsdesign.com/marketing-campaigns-sonoma-county)
+- [Print design in Sonoma County](https://www.srcsdesign.com/print-design-sonoma-county)
+- [Small business apps in Sonoma County](https://www.srcsdesign.com/business-apps-sonoma-county)
+- [AI chatbots for Santa Rosa business websites](https://www.srcsdesign.com/ai-chatbot-santa-rosa)
+- [Blog content for Sonoma County businesses](https://www.srcsdesign.com/blog-content-sonoma-county)
 
 ## Projects
 

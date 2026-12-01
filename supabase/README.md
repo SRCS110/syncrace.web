@@ -1,6 +1,6 @@
 # Onboarding database
 
-The tables behind srcs.online/start (`clients`, `onboarding_invites`, `intake_submissions`,
+The tables behind srcsdesign.com/start (`clients`, `onboarding_invites`, `intake_submissions`,
 `agreements`, `onboarding_events`) and the private `client-files` storage bucket live in the
 srcs-cms Supabase project. They were created with the `client_onboarding` migration
 (Supabase dashboard → Database → Migrations). Only `/api/onboard*` reads or writes them, with

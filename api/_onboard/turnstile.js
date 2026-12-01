@@ -5,7 +5,7 @@
 import { HttpError } from './lib.js';
 
 const VERIFY = 'https://challenges.cloudflare.com/turnstile/v0/siteverify';
-const HOSTS = () => new Set(String(process.env.TURNSTILE_HOSTNAMES || 'www.srcs.online,srcs.online').split(',').map((s) => s.trim().toLowerCase()).filter(Boolean));
+const HOSTS = () => new Set(String(process.env.TURNSTILE_HOSTNAMES || 'www.srcsdesign.com,srcsdesign.com,www.srcs.online,srcs.online').split(',').map((s) => s.trim().toLowerCase()).filter(Boolean));
 
 export async function verifyTurnstile(token, { action, ip }) {
   if (typeof token !== 'string' || !token || token.length > 2048) throw new HttpError(400, 'Please complete the verification check.', { turnstile: 'missing' });
