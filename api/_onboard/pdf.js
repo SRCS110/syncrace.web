@@ -163,7 +163,7 @@ export async function agreementPDF(doc, sig, intakeSummary, audit) {
     ['Document', `${doc.title}, template ${doc.version}`],
     ['Document fingerprint (SHA-256 of the agreement text)', audit.sha256],
     ['Agreement ID', audit.agreementId],
-    ['Issued by', `Sync Race Studios (hello@srcs.online), ${pacific(audit.inviteCreatedAt)}`],
+    ['Issued by', `Sync Race Studios (hello@srcsdesign.com), ${pacific(audit.inviteCreatedAt)}`],
     ['First opened by client', audit.inviteViewedAt ? pacific(audit.inviteViewedAt) : '—'],
     ['Intake form submitted', audit.intakeAt ? pacific(audit.intakeAt) : '—'],
     ['Signed by', `${sig.name}${sig.title ? `, ${sig.title}` : ''} <${sig.email}>`],

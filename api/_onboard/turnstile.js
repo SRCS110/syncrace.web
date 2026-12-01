@@ -10,7 +10,7 @@ const HOSTS = () => new Set(String(process.env.TURNSTILE_HOSTNAMES || 'www.srcsd
 export async function verifyTurnstile(token, { action, ip }) {
   if (typeof token !== 'string' || !token || token.length > 2048) throw new HttpError(400, 'Please complete the verification check.', { turnstile: 'missing' });
   const secret = process.env.TURNSTILE_SECRET_KEY;
-  if (!secret) { console.error('TURNSTILE_SECRET_KEY is not set; refusing request'); throw new HttpError(503, 'Verification isn’t available right now. Please email hello@srcs.online.'); }
+  if (!secret) { console.error('TURNSTILE_SECRET_KEY is not set; refusing request'); throw new HttpError(503, 'Verification isn’t available right now. Please email hello@srcsdesign.com.'); }
 
   let data;
   try {

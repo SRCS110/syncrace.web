@@ -45,7 +45,7 @@
   }
   async function renderTurnstile(el) {
     tsToken = '';
-    try { await loadTurnstile(); } catch { el.textContent = 'The verification check didn’t load. Check your connection, or email hello@srcs.online.'; return; }
+    try { await loadTurnstile(); } catch { el.textContent = 'The verification check didn’t load. Check your connection, or email hello@srcsdesign.com.'; return; }
     if (tsId !== null) { try { window.turnstile.remove(tsId); } catch {} tsId = null; }
     if (!el.isConnected) return;
     tsId = window.turnstile.render(el, {
@@ -300,7 +300,7 @@
     const draft = store.get();
     if (invite?.signed) {
       const s = invite.signed;
-      return done('This agreement is signed.', `Signed by ${s.by} on ${new Date(s.at).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })}. Need a change? Email hello@srcs.online.`, s.pdf ? [`<a class="btn" href="${esc(s.pdf)}">Download signed PDF</a>`] : []);
+      return done('This agreement is signed.', `Signed by ${s.by} on ${new Date(s.at).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })}. Need a change? Email hello@srcsdesign.com.`, s.pdf ? [`<a class="btn" href="${esc(s.pdf)}">Download signed PDF</a>`] : []);
     }
     if (!invite) {
       answers = draft?.answers || {};

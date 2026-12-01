@@ -20,7 +20,7 @@ const ROOT = process.argv[2] || path.resolve(path.dirname(fileURLToPath(import.m
 /* ---------- schema.org JSON-LD ---------- */
 const SITE = 'https://www.srcsdesign.com/';
 const ORG = { '@type': 'ProfessionalService', '@id': SITE + '#org', name: 'Sync Race Studios', alternateName: 'SRCS', url: SITE,
-  logo: SITE + 'assets/icon-512.png', image: SITE + 'assets/og/default.jpg', email: 'hello@srcs.online',
+  logo: SITE + 'assets/icon-512.png', image: SITE + 'assets/og/default.jpg', email: 'hello@srcsdesign.com',
   address: { '@type': 'PostalAddress', addressLocality: 'Santa Rosa', addressRegion: 'CA', addressCountry: 'US' },
   areaServed: { '@type': 'AdministrativeArea', name: 'Sonoma County, California' },
   description: 'Business services for local businesses: website design, logo design and branding, Google Business Profile, Google Ads, print marketing and small business apps.',
@@ -1049,7 +1049,7 @@ page('contact.html', {
       </form>
 
       <aside class="cards" style="grid-template-columns:minmax(0,1fr);gap:36px">
-        <div class="card rise"><h3>Rather just email?</h3><p><a href="mailto:hello@srcs.online" style="color:var(--lamp-ink);font-weight:500">hello@srcs.online</a></p></div>
+        <div class="card rise"><h3>Rather just email?</h3><p><a href="mailto:hello@srcsdesign.com" style="color:var(--lamp-ink);font-weight:500">hello@srcsdesign.com</a></p></div>
         <div class="card rise"><h3>What happens next</h3><p>We read it and reply with some questions, a suggested first step, or an honest "we're not the right fit." No automated sequence, no drip emails.</p></div>
         <div class="card rise"><h3>No budget yet?</h3><p>That's fine. Tell us the problem anyway and we'll give you a rough number so you know what you're planning for.</p></div>
       </aside>
@@ -1074,7 +1074,7 @@ page('contact.html', {
       if (!res.ok) throw new Error(data.error || 'Something went wrong.');
       form.reset(); status.textContent = 'Thanks, that came through. You\\'ll hear back shortly.';
     } catch (err) {
-      status.textContent = /name|email|code|HTML|long|messages/.test(err.message) ? err.message : 'That didn\\'t send. Email hello@srcs.online directly and it\\'ll reach us.';
+      status.textContent = /name|email|code|HTML|long|messages/.test(err.message) ? err.message : 'That didn\\'t send. Email hello@srcsdesign.com directly and it\\'ll reach us.';
     } finally { button.disabled = false; button.textContent = label; }
   });
 </script>`);
