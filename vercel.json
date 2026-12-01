@@ -136,6 +136,17 @@
   ],
   "redirects": [
     {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "srcs.online"
+        }
+      ],
+      "destination": "https://www.srcs.online/",
+      "permanent": true
+    },
+    {
       "source": "/:path*",
       "has": [
         {
