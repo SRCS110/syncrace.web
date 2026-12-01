@@ -20,7 +20,9 @@ const ROOT = process.argv[2] || path.resolve(path.dirname(fileURLToPath(import.m
 /* ---------- schema.org JSON-LD ---------- */
 const SITE = 'https://www.srcs.online/';
 const ORG = { '@type': 'ProfessionalService', '@id': SITE + '#org', name: 'Sync Race Studios', alternateName: 'SRCS', url: SITE,
-  logo: SITE + 'assets/srcs-curve.svg', image: SITE + 'assets/srcs-curve.svg', email: 'hello@srcs.online',
+  logo: SITE + 'assets/icon-512.png', image: SITE + 'assets/og/default.jpg', email: 'hello@srcs.online',
+  address: { '@type': 'PostalAddress', addressLocality: 'Santa Rosa', addressRegion: 'CA', addressCountry: 'US' },
+  areaServed: { '@type': 'AdministrativeArea', name: 'Sonoma County, California' },
   description: 'Business services for local businesses: website design, logo design and branding, Google Business Profile, Google Ads, print marketing and small business apps.',
   knowsAbout: ['Website design', 'AI search optimization', 'Schema markup', 'Google Business Profile', 'Google Ads', 'Logo design', 'Branding', 'Print design', 'Web applications'] };
 const strip = h => String(h).replace(/<[^>]+>/g, '').replace(/\\'/g, "'");
@@ -278,8 +280,8 @@ const own = `
 
 /* =================== HOME =================== */
 page('index.html', {
-  title: 'Sync Race Studios: Websites, Google, print and apps for local businesses',
-  desc: 'Sync Race Studios is a business services partner: website design, logo design and branding, Google Business Profile setup, Google Ads, print marketing and small business apps, all connected.',
+  title: 'Santa Rosa web design and marketing: Sync Race Studios',
+  desc: 'Sync Race Studios builds websites, logos, Google Business Profiles, ads, print and small business apps for Santa Rosa and Sonoma County businesses.',
   path: '',
 }, `
   <section class="shell hero">
@@ -465,7 +467,7 @@ ${cta(o.ctaH, o.ctaP, `contact.html?about=${o.key}`)}`);
 
 svcPage({
   file: 'websites.html', key: 'website', n: 10, kicker: 'Website design', title: 'Website design',
-  desc: 'Custom websites for local businesses, optimized for Google and AI search, with a built-in editor for your own content changes. Hosting is $49/month. Built by Sync Race Studios.',
+  desc: 'Custom websites for local businesses, optimized for Google and AI search, with a built-in editor for your own changes. From $1,200, hosting $49/month.',
   h1: 'A website that fits your business.', btn: 'Start a website',
   lede: 'Designed and built from an empty file around what your customers actually come to you for. Server-side rendered, fast and optimized, with schema markup for Google and AI search, and hosted by us for $49 a month, with a built-in editor so you can change your own content.',
   incH: 'Everything a site needs to launch',
@@ -486,7 +488,7 @@ svcPage({
 
 svcPage({
   file: 'google-business.html', key: 'google', n: 6, kicker: 'Google Business Profile & Ads', title: 'Google Business Profile and Google Ads',
-  desc: 'Google Business Profile setup and Google Ads management for local businesses: show up on Search and Maps, run ads that bring in customers, and track what each dollar brings in.',
+  desc: 'Google Business Profile setup and Google Ads management for local businesses: show up on Search and Maps and track what every ad dollar brings in.',
   h1: 'Get found on Google, then get chosen.', btn: 'Talk about Google',
   lede: 'Your Google Business Profile puts you on Search and Maps for free. Google Ads put you at the top when it matters most. We set up both properly, connect them, and track what they bring in.',
   incH: 'Google Business Profile',
@@ -509,7 +511,7 @@ svcPage({
 
 svcPage({
   file: 'branding.html', key: 'branding', n: 4, kicker: 'Logo design & branding', title: 'Logo design and branding',
-  desc: 'Logo design and branding for local businesses: a logo, colour palette, typefaces and a simple brand guide that work on your website, Google listing, signage and print.',
+  desc: 'Logo design and branding for local businesses: a logo, colour palette, typefaces and a brand guide that work on your website, signage and print.',
   h1: 'A brand that holds together everywhere.', btn: 'Start a brand',
   lede: 'A logo is the first fold. We design your mark and the small set of rules around it, colours, type and tone, so your website, Google listing, menus and signs all look like the same business.',
   incH: 'What you get',
@@ -718,7 +720,7 @@ const tier = (o) => `
   </section>`;
 page('pricing.html', {
   title: 'Pricing: Sync Race Studios',
-  desc: 'Sync Race Studios pricing: websites from $1,200 plus $49/month hosting with a built-in content editor, optimized for AI search, an optional $50/month content engine, business apps quoted per project, and Google and print work at $129/hour.',
+  desc: 'Sync Race Studios pricing: websites from $1,200 plus $49/month hosting, AI assistants $199/month, content engine $50/month, other work at $129/hour.',
   path: 'pages/pricing.html',
   extraLd: [{ '@type': 'OfferCatalog', name: 'Sync Race Studios pricing', itemListElement: [
     { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Website design and build' }, priceCurrency: 'USD', priceSpecification: { '@type': 'PriceSpecification', minPrice: 1200, priceCurrency: 'USD', description: 'One-time build.' } },
@@ -781,10 +783,10 @@ ${cta('Want a number for your project?', 'Tell us what you need and we\'ll come 
 const DATE = '2026-11-21', DATE_H = 'November 21, 2026';
 POSTS.forEach(p => {
   const url = SITE + 'pages/' + p.slug;
-  page(p.slug, { title: `${p.title}: Sync Race Studios`, desc: p.desc, path: `pages/${p.slug}`, crumb: p.short,
+  page(p.slug, { title: p.title.length > 41 ? p.title : `${p.title}: Sync Race Studios`, desc: p.desc, path: `pages/${p.slug}`, crumb: p.short,
     extraLd: [{ '@type': 'BlogPosting', headline: p.title, description: p.desc, url, mainEntityOfPage: url,
       datePublished: DATE, dateModified: DATE, articleSection: p.tag,
-      author: { '@id': SITE + '#org' }, publisher: { '@id': SITE + '#org' }, image: SITE + 'assets/srcs-curve.svg' }] }, `
+      author: { '@id': SITE + '#org' }, publisher: { '@id': SITE + '#org' }, image: SITE + 'assets/og/default.jpg' }] }, `
   <article class="shell article">
     <header class="page-top">
       <div class="col">
@@ -806,7 +808,7 @@ ${cta('Want help putting this into practice?', "Tell us about your business and 
 });
 
 page('resources.html', {
-  title: 'Resources: website, search, branding and advertising guides for small businesses',
+  title: 'Small business website and SEO guides: Sync Race Studios',
   desc: 'Practical guides from Sync Race Studios on website design, search and AI visibility, branding and Google Ads for small businesses.',
   path: 'pages/resources.html', pageType: 'CollectionPage', crumb: 'Resources',
   extraLd: [{ '@type': 'Blog', name: 'Sync Race Studios resources', url: SITE + 'pages/resources.html', publisher: { '@id': SITE + '#org' },
@@ -1247,13 +1249,41 @@ function cleanLinks(html, rel) {
   return cleanUrlsIn(html);
 }
 
+// Link previews (Open Graph + Twitter/X card) on every page, rebuilt each run.
+const OG_IMAGES = { 'wanderlust.html': ['og/wanderlust.jpg', 'Wanderlust Santa Rosa website by Sync Race Studios'],
+  'staysantarosa.html': ['og/staysantarosa.jpg', 'Stay Santa Rosa website by Sync Race Studios'],
+  'topophilia.html': ['work/topophilia-og.jpg', 'Topophilia Design Studio brand and website by Sync Race Studios'] };
+const OG_DEFAULT = ['og/default.jpg', 'Sync Race Studios: websites, Google, print and apps for local business in Santa Rosa and Sonoma County'];
+const attr = v => String(v).replace(/&(?!amp;|quot;|#)/g, '&amp;').replace(/"/g, '&quot;');
+function socialMeta(html, file) {
+  if (file === 'start-admin.html') return html;
+  const title = (html.match(/<title>([\s\S]*?)<\/title>/) || [])[1];
+  if (!title) return html;
+  const desc = (html.match(/<meta name="description" content="([^"]*)"/) || [])[1] || '';
+  const canon = (html.match(/<link rel="canonical" href="([^"]*)"/) || [])[1];
+  html = html.replace(/<meta (?:property="og:[^"]*"|name="twitter:[^"]*")[^>]*>\n?/g, '');
+  const [img, alt] = OG_IMAGES[file] || OG_DEFAULT;
+  const image = `https://www.srcs.online/assets/${img}`;
+  const tags = [
+    ['property', 'og:site_name', 'Sync Race Studios'], ['property', 'og:locale', 'en_US'],
+    ['property', 'og:type', /pages\/resources-/.test(canon || '') || /\/resources-/.test(canon || '') ? 'article' : 'website'],
+    ['property', 'og:title', title], ['property', 'og:description', desc],
+    ...(canon ? [['property', 'og:url', canon]] : []),
+    ['property', 'og:image', image], ['property', 'og:image:width', '1200'], ['property', 'og:image:height', '630'],
+    ['property', 'og:image:alt', alt],
+    ['name', 'twitter:card', 'summary_large_image'], ['name', 'twitter:title', title],
+    ['name', 'twitter:description', desc], ['name', 'twitter:image', image], ['name', 'twitter:image:alt', alt]];
+  const block = tags.map(([k, n, v]) => `<meta ${k}="${n}" content="${attr(v)}">`).join('\n') + '\n';
+  return html.replace('</head>', block + '</head>');
+}
 // Client onboarding (srcs.online/start): no CMS editing on the admin page, and both are served at /start.
-const NO_CMS = new Set(['start-admin.html']);
-const files = ['index.html', ...fs.readdirSync(`${ROOT}/pages`).filter(f => f.endsWith('.html')).map(f => `pages/${f}`)];
+const NO_CMS = new Set(['start-admin.html', '404.html']);
+const files = ['index.html', '404.html', ...fs.readdirSync(`${ROOT}/pages`).filter(f => f.endsWith('.html')).map(f => `pages/${f}`)];
 // Icons: the same dragon-curve set on every page, by absolute path.
 const ICONS = '<link rel="icon" href="/favicon.ico" sizes="48x48">\n<link rel="icon" href="/assets/srcs-curve.svg" type="image/svg+xml">\n<link rel="apple-touch-icon" href="/apple-touch-icon.png">\n<link rel="manifest" href="/site.webmanifest">\n';
 for (const rel of files) {
   let html = fs.readFileSync(`${ROOT}/${rel}`, 'utf8');
+  html = socialMeta(html, path.basename(rel));
   html = html.replace(/<link rel="(?:icon|apple-touch-icon|manifest)"[^>]*>\n?/g, '').replace('</head>', ICONS + '</head>');
   if (!html.includes('<site-nav')) { fs.writeFileSync(`${ROOT}/${rel}`, cleanLinks(html, rel)); continue; }   // e.g. the old redirect page
   const inPages = rel.startsWith('pages/'), file = path.basename(rel);
@@ -1299,7 +1329,7 @@ for (const rel of files) {
   // social profiles on the business entity, every page
   html = html.replace(/<script type="application\/ld\+json">\n([\s\S]*?)\n<\/script>/, (m, j) => {
     const data = JSON.parse(j);
-    (data['@graph'] || []).forEach(x => { if (x['@type'] === 'ProfessionalService') x.sameAs = ['https://www.instagram.com/syncracestudios/']; });
+    (data['@graph'] || []).forEach(x => { if (x['@type'] === 'ProfessionalService') Object.assign(x, { logo: ORG.logo, image: ORG.image, address: ORG.address, areaServed: ORG.areaServed, sameAs: ['https://www.instagram.com/syncracestudios/'] }); });
     return `<script type="application/ld+json">\n${JSON.stringify(data, null, 1)}\n</script>`;
   });
 
