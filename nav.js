@@ -304,7 +304,7 @@ const loadAgent = (() => {
     if (done || /^\/(pages\/)?start/.test(location.pathname)) return;
     done = true;
     const s = document.createElement('script');
-    s.src = 'https://cms.srcs.online/agent.js';
+    s.src = 'https://cms.srcsdesign.com/agent.js';
     s.async = true;
     s.dataset.agent = 'srcs';
     s.dataset.font = 'Jost, system-ui, sans-serif';

@@ -56,7 +56,7 @@ const mail1 = (v, label) => { const r = cleanEmail(v, label); if (r.error) throw
 const uuid = (v, what = 'client') => { const x = String(v || ''); if (!UUID.test(x)) throw new HttpError(400, `Invalid ${what}`); return x; };
 const num = (v, min, max) => { const n = Number(v); return v === '' || v == null || !Number.isFinite(n) ? null : Math.min(max, Math.max(min, Math.round(n * 100) / 100)); };
 const day = (v) => (typeof v === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(v) ? v : null);
-const CMS = (process.env.CMS_ORIGIN || 'https://cms.srcs.online').replace(/\/$/, '');
+const CMS = (process.env.CMS_ORIGIN || 'https://cms.srcsdesign.com').replace(/\/$/, '');
 const link = (t) => `${SITE}/start?invite=${t}`;
 
 export default handler(['GET', 'POST'], async (req, res) => {
