@@ -58,7 +58,7 @@ Sync Race Studios serves businesses across Sonoma County, California.
 - Stay Santa Rosa (staysantarosa.com): Travel guide to Santa Rosa and Sonoma wine country created by Hotel E and Art House Santa Rosa, with a searchable 79-place directory and direct hotel booking. Live.
 - Topophilia Design Studio (topophiliadesign.com): Interior and wardrobe design studio in Santa Rosa serving Sonoma County and the Bay Area. Full logo and brand identity, custom website design, and Google Analytics, Google Search Console and Bing Webmaster Tools setup. Live.
 - Surfline 8th Ave. So (surflinejaxbeach.com): Marketing website with an availability calendar for a Jacksonville, Florida vacation rental. Live.
-- Visual HTML editor (htmlv.srcs.online): Lets clients change text and images on their own site without touching code.
+- Visual HTML editor (htmlv.srcsdesign.com): Lets clients change text and images on their own site without touching code.
 
 ## Contact
 

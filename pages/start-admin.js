@@ -1,5 +1,5 @@
 (() => {
-  const CMS = 'https://cms.srcs.online', SITE_KEY = 'srcs', KEY = 'srcs-cms:' + SITE_KEY;
+  const CMS = 'https://cms.srcsdesign.com', SITE_KEY = 'srcs', KEY = 'srcs-cms:' + SITE_KEY;
   const $ = (id) => document.getElementById(id);
   const esc = (s) => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
   const money = (n) => (n == null ? '—' : '$' + Number(n).toLocaleString('en-US', { maximumFractionDigits: 2 }));
@@ -22,7 +22,7 @@
   $('signin-btn').addEventListener('click', () => { try { if (route.client) sessionStorage.setItem('srcs-admin-client', route.client); } catch {} });
 
   // Passes last 12 hours; a new one comes from the sign-in page (no new email while
-  // you're still signed in at cms.srcs.online).
+  // you're still signed in at cms.srcsdesign.com).
   async function api(method, query, body) {
     const a = auth.get();
     if (!a || (a.expires_at && a.expires_at * 1000 < Date.now() + 30_000)) throw Object.assign(new Error('Please sign in.'), { status: 401 });
