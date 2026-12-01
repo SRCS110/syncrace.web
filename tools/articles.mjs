@@ -5,7 +5,7 @@ export const POSTS = [
   title: 'Squarespace and Wix: where website builders hold your traffic back',
   short: 'Where website builders hold your traffic back',
   tag: 'Website design',
-  desc: 'Squarespace and Wix are quick to start with, but they limit the technical control that search and AI visibility depend on. What builders do well, where they fall short, and what to ask for instead.',
+  desc: 'Squarespace and Wix are quick to start, but limit the technical control search and AI visibility depend on. Where they fall short and what to ask for.',
   read: 6,
   lede: 'Squarespace and Wix make it easy to get a site online in an afternoon. That convenience comes with limits, and most of them show up later, in how well the site is found.',
   body: [
@@ -41,7 +41,7 @@ export const POSTS = [
   title: 'Why your website needs Google Search Console and Bing Webmaster Tools',
   short: 'Google Search Console and Bing Webmaster Tools',
   tag: 'Search',
-  desc: 'Two free tools tell you whether Google and Bing can find your website, which searches bring people in, and what is broken. Why both matter, including for AI search.',
+  desc: 'Two free tools show whether Google and Bing can find your website, which searches bring people in and what is broken, and why both matter for AI search.',
   read: 5,
   lede: 'Launching a website doesn’t mean search engines know it exists. Google Search Console and Bing Webmaster Tools are free, take minutes to set up, and are the only way to see your site the way search engines do.',
   body: [
@@ -73,7 +73,7 @@ export const POSTS = [
   title: 'Backlinks: why they matter and how a local business can earn them',
   short: 'How to earn backlinks',
   tag: 'Search',
-  desc: 'Links from other websites are one of the strongest signals search engines use. Why backlinks matter, which ones count, and practical ways a local business can earn them without buying links.',
+  desc: 'Links from other sites are one of the strongest search signals. Why backlinks matter, which ones count, and how a local business can earn them.',
   read: 6,
   lede: 'A backlink is a link to your website from someone else’s. To search engines, each good one is a vote of confidence, and for a small business a handful of the right ones can matter more than anything else you change on your site.',
   body: [
@@ -110,7 +110,7 @@ export const POSTS = [
   title: 'Why quality branding matters for a small business',
   short: 'Why quality branding matters',
   tag: 'Branding',
-  desc: 'A clear, consistent brand makes a small business easier to recognise, remember and trust. What good branding actually includes, and how to keep it consistent everywhere.',
+  desc: 'A clear, consistent brand makes a small business easier to recognise, remember and trust. What good branding includes and how to keep it consistent.',
   read: 5,
   lede: 'Branding isn’t just a logo, and it isn’t only for big companies. For a small business it’s the difference between being recognised and being scrolled past.',
   body: [
