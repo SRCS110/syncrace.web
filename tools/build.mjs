@@ -1,4 +1,4 @@
-// Build for srcs.online. Run:  node tools/build.mjs
+// Build for srcsdesign.com. Run:  node tools/build.mjs
 // 1. Generates the pages defined below (home, services, pricing, about, resources…).
 // 2. Post-processes EVERY .html page: writes the nav, footer, skip link,
 //    breadcrumbs (visible + BreadcrumbList schema) and dragon-curve icons
@@ -18,7 +18,7 @@ const ROOT = process.argv[2] || path.resolve(path.dirname(fileURLToPath(import.m
 
 
 /* ---------- schema.org JSON-LD ---------- */
-const SITE = 'https://www.srcs.online/';
+const SITE = 'https://www.srcsdesign.com/';
 const ORG = { '@type': 'ProfessionalService', '@id': SITE + '#org', name: 'Sync Race Studios', alternateName: 'SRCS', url: SITE,
   logo: SITE + 'assets/icon-512.png', image: SITE + 'assets/og/default.jpg', email: 'hello@srcs.online',
   address: { '@type': 'PostalAddress', addressLocality: 'Santa Rosa', addressRegion: 'CA', addressCountry: 'US' },
@@ -53,11 +53,11 @@ const head = ({ title, desc, path, root }) => {
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>${title}</title>
 <meta name="description" content="${desc}">
-<link rel="canonical" href="https://www.srcs.online/${path}">
+<link rel="canonical" href="https://www.srcsdesign.com/${path}">
 <meta property="og:title" content="${title}">
 <meta property="og:description" content="${desc}">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://www.srcs.online/${path}">
+<meta property="og:url" content="https://www.srcsdesign.com/${path}">
 <meta name="theme-color" content="#FBF8F4">
 <link rel="icon" href="${r}assets/srcs-curve.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -842,7 +842,7 @@ const SM = [
 ];
 page('sitemap.html', {
   title: 'Sitemap: Sync Race Studios',
-  desc: 'Every page on srcs.online: services, pricing, work, about and legal pages.',
+  desc: 'Every page on srcsdesign.com: services, pricing, work, about and legal pages.',
   path: 'pages/sitemap.html', crumb: 'Sitemap',
 }, `
   <section class="shell page-top">
@@ -1226,7 +1226,7 @@ function cms(html, rel) {
 // Clean URLs: pages are served at /services, /about … (vercel.json rewrites them to
 // /pages/*.html and redirects the old .html addresses). Every link a page makes is
 // rewritten to a root-absolute clean path, so it works from any address.
-const SITE_ORIGIN = 'https://www.srcs.online';
+const SITE_ORIGIN = 'https://www.srcsdesign.com';
 const cleanPath = (pathname) => {
   if (pathname === '/index.html') return '/';
   if (pathname === '/pages/start.html') return '/start';
@@ -1263,7 +1263,7 @@ function socialMeta(html, file) {
   const canon = (html.match(/<link rel="canonical" href="([^"]*)"/) || [])[1];
   html = html.replace(/<meta (?:property="og:[^"]*"|name="twitter:[^"]*")[^>]*>\n?/g, '');
   const [img, alt] = OG_IMAGES[file] || OG_DEFAULT;
-  const image = `https://www.srcs.online/assets/${img}`;
+  const image = `https://www.srcsdesign.com/assets/${img}`;
   const tags = [
     ['property', 'og:site_name', 'Sync Race Studios'], ['property', 'og:locale', 'en_US'],
     ['property', 'og:type', /pages\/resources-/.test(canon || '') || /\/resources-/.test(canon || '') ? 'article' : 'website'],
@@ -1276,7 +1276,7 @@ function socialMeta(html, file) {
   const block = tags.map(([k, n, v]) => `<meta ${k}="${n}" content="${attr(v)}">`).join('\n') + '\n';
   return html.replace('</head>', block + '</head>');
 }
-// Client onboarding (srcs.online/start): no CMS editing on the admin page, and both are served at /start.
+// Client onboarding (srcsdesign.com/start): no CMS editing on the admin page, and both are served at /start.
 const NO_CMS = new Set(['start-admin.html', '404.html']);
 const files = ['index.html', '404.html', ...fs.readdirSync(`${ROOT}/pages`).filter(f => f.endsWith('.html')).map(f => `pages/${f}`)];
 // Icons: the same dragon-curve set on every page, by absolute path.

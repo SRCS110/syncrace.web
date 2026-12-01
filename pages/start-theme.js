@@ -1,4 +1,4 @@
-/* Theme before first paint (srcs.online/start pages, kept external for the CSP). */
+/* Theme before first paint (srcsdesign.com/start pages, kept external for the CSP). */
 (function(){try{
   if(localStorage.getItem('sr-theme-v')!=='2'){localStorage.removeItem('sr-theme');localStorage.setItem('sr-theme-v','2');}
   if(localStorage.getItem('sr-theme')==='dark'){document.documentElement.classList.add('dark');}

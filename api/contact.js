@@ -10,7 +10,7 @@
                                  verified in Resend — see the note below.
 
    IMPORTANT: Resend will reject the send if CONTACT_FROM is on an
-   unverified domain. Add srcs.online under resend.com/domains and
+   unverified domain. Add srcsdesign.com under resend.com/domains and
    add the DNS records it gives you before going live. Until that's
    done, use onboarding@resend.dev, which only delivers to the email
    address on your own Resend account — fine for testing, not for real.
@@ -115,7 +115,7 @@ ${clean.phone  ? `Phone: ${clean.phone}\n` : ''}${clean.budget ? `Budget: ${clea
 ${clean.message}
 
 —
-Sent from the contact form at srcs.online`,
+Sent from the contact form at srcsdesign.com`,
     });
 
     if (error) {
