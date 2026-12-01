@@ -8,8 +8,8 @@ import { checkRequest, lockHeaders } from './guard.js';
 export const SITE = (process.env.SITE_ORIGIN || 'https://www.srcsdesign.com').replace(/\/$/, '');
 export const BUCKET = 'client-files';
 const SUPABASE_URL = process.env.SUPABASE_URL || 'https://jhlnvcpfldlnraaoyhkz.supabase.co';
-const NOTIFY = process.env.ONBOARD_NOTIFY || process.env.CONTACT_TO || process.env.CONTACT_TO_EMAIL || 'hello@srcs.online';
-const FROM = process.env.CONTACT_FROM || process.env.CONTACT_FROM_EMAIL || 'Sync Race Studios <hello@srcs.online>';
+const NOTIFY = process.env.ONBOARD_NOTIFY || process.env.CONTACT_TO || process.env.CONTACT_TO_EMAIL || 'hello@srcsdesign.com';
+const FROM = process.env.CONTACT_FROM || process.env.CONTACT_FROM_EMAIL || 'Sync Race Studios <hello@srcsdesign.com>';
 
 export class HttpError extends Error {
   constructor(status, message, extra) { super(message); this.status = status; this.extra = extra; }
@@ -19,7 +19,7 @@ let client;
 export function db() {
   if (!client) {
     const key = process.env.SUPABASE_SERVICE_ROLE_KEY || process.env.SUPABASE_SECRET_KEY;
-    if (!key) throw new HttpError(503, 'Onboarding isn’t switched on yet. Please email hello@srcs.online.');
+    if (!key) throw new HttpError(503, 'Onboarding isn’t switched on yet. Please email hello@srcsdesign.com.');
     client = createClient(SUPABASE_URL, key, { auth: { persistSession: false, autoRefreshToken: false } });
   }
   return client;
@@ -47,7 +47,7 @@ export function handler(methods, fn, { maxBytes = 64 * 1024 } = {}) {
     } catch (e) {
       if (e instanceof HttpError) return send(res, e.status, { error: e.message, ...(e.extra || {}) });
       console.error('api error', e);
-      send(res, 500, { error: 'Something went wrong on our side. Please try again, or email hello@srcs.online.' });
+      send(res, 500, { error: 'Something went wrong on our side. Please try again, or email hello@srcsdesign.com.' });
     }
   };
 }
@@ -79,7 +79,7 @@ export async function rateLimit(req, kinds, max, { windowMs = 3600_000, scope = 
     else if (scope && typeof scope === 'object') for (const [k, v] of Object.entries(scope)) q = q.eq(k, v);
     const r = await q;
     if (r.error) throw r.error;
-    if (r.count >= max) throw new HttpError(429, message || 'Too many attempts. Please wait a while and try again, or email hello@srcs.online.');
+    if (r.count >= max) throw new HttpError(429, message || 'Too many attempts. Please wait a while and try again, or email hello@srcsdesign.com.');
   } catch (e) {
     if (!failOpen || (e instanceof HttpError && e.status === 429)) throw e;
     console.error('rate limiter unavailable', e);

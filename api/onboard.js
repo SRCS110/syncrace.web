@@ -28,13 +28,13 @@ const SIGNED_LINK_DAYS = 30;   // a signed agreement's link keeps working this l
 const field = (v, opts) => { const r = cleanText(v, opts); if (r.error) throw new HttpError(400, r.error); return r.value; };
 
 async function loadInvite(req, t) {
-  const invalid = 'That link isn’t valid. Please use the link from your email, or contact hello@srcs.online.';
+  const invalid = 'That link isn’t valid. Please use the link from your email, or contact hello@srcsdesign.com.';
   // Guessing links: after 15 wrong ones in an hour, this connection is locked out.
-  await rateLimit(req, ['bad_token'], 15, { message: 'Too many invalid links from this connection. Please wait an hour, or email hello@srcs.online.' });
+  await rateLimit(req, ['bad_token'], 15, { message: 'Too many invalid links from this connection. Please wait an hour, or email hello@srcsdesign.com.' });
   const inv = validToken(t) ? must(await db().from('onboarding_invites').select('*').eq('token', t).maybeSingle()) : null;
   if (!inv) { await logEvent(req, 'bad_token'); throw new HttpError(404, invalid); }
-  if (!inv.signed_at && new Date(inv.expires_at) < new Date()) throw new HttpError(410, 'This link has expired. Email hello@srcs.online and we’ll send a new one.');
-  if (inv.signed_at && Date.now() - new Date(inv.signed_at).getTime() > SIGNED_LINK_DAYS * 86400_000) throw new HttpError(410, 'This agreement was signed and its link has now closed. Email hello@srcs.online for a copy.');
+  if (!inv.signed_at && new Date(inv.expires_at) < new Date()) throw new HttpError(410, 'This link has expired. Email hello@srcsdesign.com and we’ll send a new one.');
+  if (inv.signed_at && Date.now() - new Date(inv.signed_at).getTime() > SIGNED_LINK_DAYS * 86400_000) throw new HttpError(410, 'This agreement was signed and its link has now closed. Email hello@srcsdesign.com for a copy.');
   const client = must(await db().from('clients').select('*').eq('id', inv.client_id).single());
   return { inv, client };
 }
@@ -76,11 +76,11 @@ export default handler(['GET', 'POST'], async (req, res) => {
     let inv = null, client;
     if (req.body.t) {
       ({ inv, client } = await loadInvite(req, req.body.t));
-      if (inv.signed_at) throw new HttpError(409, 'This agreement is already signed. Email hello@srcs.online to update your details.');
+      if (inv.signed_at) throw new HttpError(409, 'This agreement is already signed. Email hello@srcsdesign.com to update your details.');
       await rateLimit(req, ['intake_invited'], 5, { scope: { invite_id: inv.id } });
     } else {
       await rateLimit(req, ['intake_open'], 3);
-      await rateLimit(req, ['intake_open'], 30, { scope: 'global', windowMs: 86400_000, message: 'We’re getting a lot of requests right now. Please email hello@srcs.online instead.' });
+      await rateLimit(req, ['intake_open'], 30, { scope: 'global', windowMs: 86400_000, message: 'We’re getting a lot of requests right now. Please email hello@srcsdesign.com instead.' });
       // The public form (no project link) must pass Cloudflare Turnstile.
       await verifyTurnstile(req.body['cf-turnstile-response'], { action: 'start_intake', ip: ipOf(req) });
       client = must(await db().from('clients').insert({
@@ -179,8 +179,8 @@ export default handler(['GET', 'POST'], async (req, res) => {
     const to = [...new Set([email, String(client.contact_email || '').toLowerCase()].filter((e) => EMAIL.test(e)))];
     const sentClient = await mail({
       to, replyTo: notifyTo, subject: `Your signed agreement with Sync Race Studios`, attachments,
-      text: `Hi ${name.split(' ')[0]},\n\nThanks for signing. Your copy of the Client Service Agreement for "${inv.project_name}" is attached.\n\nNext, we'll send your deposit invoice and set up a kickoff call.\n\nDaniel, Sync Race Studios\nhello@srcs.online`,
-      html: `<p>Hi ${escHtml(name.split(' ')[0])},</p><p>Thanks for signing. Your copy of the Client Service Agreement for “${escHtml(inv.project_name)}” is attached.</p><p>Next, we’ll send your deposit invoice and set up a kickoff call.</p><p>Daniel, Sync Race Studios<br><a href="mailto:hello@srcs.online">hello@srcs.online</a></p>`,
+      text: `Hi ${name.split(' ')[0]},\n\nThanks for signing. Your copy of the Client Service Agreement for "${inv.project_name}" is attached.\n\nNext, we'll send your deposit invoice and set up a kickoff call.\n\nDaniel, Sync Race Studios\nhello@srcsdesign.com`,
+      html: `<p>Hi ${escHtml(name.split(' ')[0])},</p><p>Thanks for signing. Your copy of the Client Service Agreement for “${escHtml(inv.project_name)}” is attached.</p><p>Next, we’ll send your deposit invoice and set up a kickoff call.</p><p>Daniel, Sync Race Studios<br><a href="mailto:hello@srcsdesign.com">hello@srcsdesign.com</a></p>`,
     });
     await mail({
       to: notifyTo, replyTo: `${name} <${email}>`, subject: `Signed: ${client.business_name} — ${inv.project_name}`, attachments,

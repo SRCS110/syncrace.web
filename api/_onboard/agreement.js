@@ -44,7 +44,7 @@ export function buildAgreement(invite, client, intake) {
     {
       h: '1. Parties and project',
       blocks: [
-        { p: `This Client Service Agreement ("Agreement") is between **Sync Race Studios** ("SRCS"), serving Sonoma County, California, hello@srcs.online, and ${clientName} ("Client").` },
+        { p: `This Client Service Agreement ("Agreement") is between **Sync Race Studios** ("SRCS"), serving Sonoma County, California, hello@srcsdesign.com, and ${clientName} ("Client").` },
         { table: { head: ['', ''], rows: parties } },
         { p: `The project is described in Section 2 and in the Client Intake Form submitted by Client${intake?.submitted_at ? ` on ${longDate(intake.submitted_at)}` : ''}, which is part of this Agreement.` },
       ],
