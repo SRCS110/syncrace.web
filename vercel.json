@@ -144,7 +144,7 @@
         }
       ],
       "destination": "https://www.srcsdesign.com/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/:path*",
@@ -155,7 +155,7 @@
         }
       ],
       "destination": "https://www.srcsdesign.com/:path*",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/pages/creativestudio.html",
