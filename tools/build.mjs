@@ -1236,8 +1236,8 @@ const cleanPath = (pathname) => {
   return m ? '/' + m[1] : pathname;
 };
 const cleanUrlsIn = (text) => text
-  .replace(/https:\/\/www\.srcs\.online\/index\.html/g, SITE_ORIGIN + '/')
-  .replace(/https:\/\/www\.srcs\.online(\/pages\/[a-z0-9-]+\.html)/g, (m, p) => SITE_ORIGIN + cleanPath(p));
+  .replace(/https:\/\/www\.srcsdesign\.com\/index\.html/g, SITE_ORIGIN + '/')
+  .replace(/https:\/\/www\.srcsdesign\.com(\/pages\/[a-z0-9-]+\.html)/g, (m, p) => SITE_ORIGIN + cleanPath(p));
 function cleanLinks(html, rel) {
   const base = `https://x/${rel}`;
   html = html.replace(/\b(href|src|action)="([^"]*)"/g, (m, attr, val) => {
